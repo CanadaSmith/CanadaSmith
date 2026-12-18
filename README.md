@@ -1,16 +1,20 @@
-## Hi there 👋
+# Morning, I'm CanadaSmith 🌙
 
-<!--
-**CanadaSmith/CanadaSmith** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer. Ctrl+C, Ctrl+V enthusiast.
 
-Here are some ideas to get you started:
+- C++
+- PHP
+- SQL
+- Elixir
+- Dart
+- Enjoys martial arts
+- A firm believer in good documentation
+- ⚡ Loves vinyl records
+- 🎯 Interested in testing and distributed systems
+- 🌱 Learning English and Hungarian
+- 📍 Based in Dublin, Ireland
+- testing
+- distributed systems
+- type systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Always happy to talk shop._
